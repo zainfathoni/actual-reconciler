@@ -1,0 +1,11 @@
+{
+  "groceries": "your-groceries-category-uuid",
+  "restaurant": "your-restaurant-category-uuid",
+  "cafe": "your-cafe-category-uuid",
+  "fashion": "your-fashion-category-uuid",
+  "medical": "your-medical-category-uuid",
+  "eMoney": "your-emoney-category-uuid",
+  "entertainment": "your-entertainment-category-uuid",
+  "household": "your-household-category-uuid",
+  "transport": "your-transport-category-uuid"
+}

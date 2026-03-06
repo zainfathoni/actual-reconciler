@@ -1,0 +1,16 @@
+{
+  "name": "actual-reconcile",
+  "version": "1.0.0",
+  "description": "Reconcile bank statements with Actual Budget using the @actual-app/api",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-account.mjs",
+    "import": "node scripts/import-transactions.mjs",
+    "fix": "node scripts/fix-amount.mjs",
+    "reconcile": "node scripts/mark-reconciled.mjs"
+  },
+  "dependencies": {
+    "@actual-app/api": "^25.1.0"
+  },
+  "license": "MIT"
+}
